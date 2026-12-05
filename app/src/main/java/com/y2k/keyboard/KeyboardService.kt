@@ -12,6 +12,7 @@ class KeyboardService : InputMethodService() {
 
     private var isShift = false
     private var isSymbols = false
+    private var keyboardView: LinearLayout? = null
 
     private val rowsLower = listOf(
         "q w e r t y u i o p",
@@ -30,6 +31,7 @@ class KeyboardService : InputMethodService() {
             setBackgroundColor(Color.parseColor("#0A0014"))
             setPadding(8, 8, 8, 8)
         }
+        keyboardView = root
         buildRows(root)
         return root
     }
@@ -112,6 +114,6 @@ class KeyboardService : InputMethodService() {
     }
 
     private fun refresh() {
-        (inputView as? LinearLayout)?.let { buildRows(it) }
+        keyboardView?.let { buildRows(it) }
     }
 }

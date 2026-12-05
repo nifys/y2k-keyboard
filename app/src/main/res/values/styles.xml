@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Y2K" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/y2k_bg</item>
+        <item name="colorPrimary">@color/y2k_magenta</item>
+        <item name="colorAccent">@color/y2k_cyan</item>
+    </style>
+</resources>
